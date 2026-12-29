@@ -32,9 +32,9 @@ My hoppies is playing football, photography and coding
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-176%20hrs%205%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-177%20hrs%209%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-90%20hrs%2048%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-91%20hrs%2052%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
 
@@ -77,50 +77,50 @@ Sunday                   394 commits         █████░░░░░░�
 🕑︎ Time Zone: America/Denver
 
 💬 Programming Languages: 
-TypeScript               13 hrs 47 mins      ██████████████████████░░░   89.30 % 
-CSS                      35 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.83 % 
-Markdown                 28 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.05 % 
-Prisma                   23 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.58 % 
-Other                    7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.81 % 
+TypeScript               13 hrs              ██████████████████████░░░   88.73 % 
+CSS                      35 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.04 % 
+Markdown                 28 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.22 % 
+Prisma                   23 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.72 % 
+Other                    7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.85 % 
 
 🔥 Editors: 
-VS Code                  10 hrs 25 mins      █████████████████░░░░░░░░   67.45 % 
-Copilot CLI              1 hr 42 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.03 % 
-Antigravity IDE          1 hr 37 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.54 % 
-Antigravity              50 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.43 % 
-Antigravity Desktop      37 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.07 % 
+VS Code                  9 hrs 8 mins        ████████████████░░░░░░░░░   62.35 % 
+Antigravity IDE          1 hr 49 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.45 % 
+Copilot CLI              1 hr 26 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.81 % 
+Antigravity              1 hr 17 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.77 % 
+Antigravity Desktop      44 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.06 % 
 
 🐱‍💻 Projects: 
-university-recruitment-cr15 hrs 26 mins      █████████████████████████   100.00 % 
+university-recruitment-cr14 hrs 39 mins      █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Windows                  15 hrs 26 mins      █████████████████████████   100.00 % 
+Windows                  14 hrs 39 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 5 hrs 54 mins (38.29%)
+⏱ AI Coding Time: 6 hrs 23 mins (43.56%)
 
-✍️ 2,212 lines written by AI, 3,146 lines written by hand (41.28% AI-written)
+✍️ 1,631 lines written by AI, 2,909 lines written by hand (35.93% AI-written)
 
-🔤 2,071,037 Input Tokens, 269,926 Output Tokens
+🔤 2,008,644 Input Tokens, 257,341 Output Tokens
 
-💵 $17.26 Estimated AI Cost This Week
+💵 $17.24 Estimated AI Cost This Week
 
-🧠 13 AI Sessions, 80 AI Prompts
+🧠 13 AI Sessions, 90 AI Prompts
 
-GPT                      2,204 lines         ████████████████████████░   95.87 % 
-Code                     95 lines            █░░░░░░░░░░░░░░░░░░░░░░░░   04.13 % 
+GPT                      1,623 lines         ████████████████████████░   94.47 % 
+Code                     95 lines            █░░░░░░░░░░░░░░░░░░░░░░░░   05.53 % 
 Vscode                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Cline-Cli                0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-⚖️ Balanced with AI — 41.28% of written lines came from AI
-📝 Concise Prompter — average 436 characters per prompt
-🔁 Iterative Prompter — average 6 prompts per session
-🔍 Hands-On Reviewer — 65.45% of changed lines were hand-edited
+⚖️ Balanced with AI — 35.93% of written lines came from AI
+📝 Concise Prompter — average 357 characters per prompt
+🔁 Iterative Prompter — average 7 prompts per session
+🔍 Hands-On Reviewer — 70.46% of changed lines were hand-edited
 ```
 
 **I Mostly Code in TypeScript** 
@@ -140,6 +140,6 @@ Go                       1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/DuyCaChef/DuyCaChef/main/assets/bar_graph.png)
 
 
- Last Updated on 28/12/2026 03:40:39 UTC
+ Last Updated on 29/12/2026 05:06:57 UTC
 <!--END_SECTION:waka-->
 
