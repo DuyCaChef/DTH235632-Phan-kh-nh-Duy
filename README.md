@@ -32,17 +32,17 @@ My hoppies is playing football, photography and coding
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-177%20hrs%209%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-177%20hrs%2055%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-91%20hrs%2052%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-92%20hrs%2038%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
-> 📦 130.3 kB Used in GitHub's Storage 
+> 📦 130.4 kB Used in GitHub's Storage 
  > 
-> 🏆 658 Contributions in the Year 2026
+> 🏆 680 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
@@ -53,21 +53,21 @@ My hoppies is playing football, photography and coding
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                598 commits         ███████░░░░░░░░░░░░░░░░░░   27.70 % 
-🌆 Daytime                106 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   04.91 % 
-🌃 Evening                296 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.71 % 
-🌙 Night                  1159 commits        █████████████░░░░░░░░░░░░   53.68 % 
+🌞 Morning                602 commits         ███████░░░░░░░░░░░░░░░░░░   27.60 % 
+🌆 Daytime                106 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   04.86 % 
+🌃 Evening                296 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.57 % 
+🌙 Night                  1177 commits        █████████████░░░░░░░░░░░░   53.97 % 
 ```
-📅 **I'm Most Productive on Sunday** 
+📅 **I'm Most Productive on Tuesday** 
 
 ```text
-Monday                   307 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.22 % 
-Tuesday                  384 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.79 % 
-Wednesday                338 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.66 % 
-Thursday                 246 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.39 % 
-Friday                   268 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.41 % 
-Saturday                 222 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.28 % 
-Sunday                   394 commits         █████░░░░░░░░░░░░░░░░░░░░   18.25 % 
+Monday                   317 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.53 % 
+Tuesday                  396 commits         █████░░░░░░░░░░░░░░░░░░░░   18.16 % 
+Wednesday                338 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.50 % 
+Thursday                 246 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.28 % 
+Friday                   268 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.29 % 
+Saturday                 222 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.18 % 
+Sunday                   394 commits         █████░░░░░░░░░░░░░░░░░░░░   18.07 % 
 ```
 
 
@@ -77,50 +77,50 @@ Sunday                   394 commits         █████░░░░░░�
 🕑︎ Time Zone: America/Denver
 
 💬 Programming Languages: 
-TypeScript               13 hrs              ██████████████████████░░░   88.73 % 
-CSS                      35 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.04 % 
-Markdown                 28 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.22 % 
-Prisma                   23 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.72 % 
-Other                    7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.85 % 
+TypeScript               14 hrs 21 mins      ██████████████████████░░░   87.94 % 
+Markdown                 42 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.35 % 
+CSS                      35 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.62 % 
+Prisma                   19 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.97 % 
+Other                    16 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.71 % 
 
 🔥 Editors: 
-VS Code                  9 hrs 8 mins        ████████████████░░░░░░░░░   62.35 % 
-Antigravity IDE          1 hr 49 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.45 % 
-Copilot CLI              1 hr 26 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.81 % 
-Antigravity              1 hr 17 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.77 % 
-Antigravity Desktop      44 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.06 % 
+VS Code                  7 hrs 42 mins       ████████████░░░░░░░░░░░░░   47.21 % 
+Antigravity IDE          3 hrs 2 mins        █████░░░░░░░░░░░░░░░░░░░░   18.65 % 
+Copilot CLI              2 hrs 53 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.72 % 
+Antigravity              1 hr 27 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.96 % 
+Antigravity Desktop      44 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.54 % 
 
 🐱‍💻 Projects: 
-university-recruitment-cr14 hrs 39 mins      █████████████████████████   100.00 % 
+university-recruitment-cr16 hrs 19 mins      █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Windows                  14 hrs 39 mins      █████████████████████████   100.00 % 
+Windows                  16 hrs 19 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 6 hrs 23 mins (43.56%)
+⏱ AI Coding Time: 9 hrs 38 mins (59.06%)
 
-✍️ 1,631 lines written by AI, 2,909 lines written by hand (35.93% AI-written)
+✍️ 2,539 lines written by AI, 2,281 lines written by hand (52.68% AI-written)
 
-🔤 2,008,644 Input Tokens, 257,341 Output Tokens
+🔤 2,844,664 Input Tokens, 468,927 Output Tokens
 
-💵 $17.24 Estimated AI Cost This Week
+💵 $17.61 Estimated AI Cost This Week
 
-🧠 13 AI Sessions, 90 AI Prompts
+🧠 13 AI Sessions, 144 AI Prompts
 
-GPT                      1,623 lines         ████████████████████████░   94.47 % 
-Code                     95 lines            █░░░░░░░░░░░░░░░░░░░░░░░░   05.53 % 
+GPT                      4,552 lines         ████████████████████████░   97.96 % 
+Code                     95 lines            █░░░░░░░░░░░░░░░░░░░░░░░░   02.04 % 
 Vscode                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Cline-Cli                0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-⚖️ Balanced with AI — 35.93% of written lines came from AI
-📝 Concise Prompter — average 357 characters per prompt
-🔁 Iterative Prompter — average 7 prompts per session
-🔍 Hands-On Reviewer — 70.46% of changed lines were hand-edited
+⚖️ Balanced with AI — 52.68% of written lines came from AI
+📝 Concise Prompter — average 283 characters per prompt
+🔁 Iterative Prompter — average 11 prompts per session
+🚀 High AI Trust — 41.26% of changed lines were hand-edited
 ```
 
 **I Mostly Code in TypeScript** 
@@ -140,6 +140,6 @@ Go                       1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/DuyCaChef/DuyCaChef/main/assets/bar_graph.png)
 
 
- Last Updated on 29/12/2026 05:06:57 UTC
+ Last Updated on 30/12/2026 03:56:52 UTC
 <!--END_SECTION:waka-->
 
